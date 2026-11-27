@@ -1,0 +1,26 @@
+* Modelos del TP5 (Electronica Aplicada II, UTN FRC)
+* Circuito acondicionador de senal para el sensor LM335
+*
+* ---------------------------------------------------------------------------
+* LM335: sensor de temperatura de dos terminales (se comporta como un Zener).
+*
+* LTspice no trae el LM335, y ni TI ni ST publican un modelo SPICE. Este
+* modelo usa la ecuacion del sensor que da la consigna:
+*     Vt = 10 mV/C x T + 2,73 V      (con IR = 1 mA)
+* que coincide con la hoja de datos (TI SNIS160E): 2,98 V a 25 C.
+* Tiene la impedancia dinamica tipica de 0,6 ohm, asi que la tension cambia
+* un poco con la corriente, como en el sensor real.
+*
+* Pines: K = + (catodo), A = - (anodo), T = temperatura del sensor en C
+* (1 V = 1 C). La temperatura entra por el pin T para poder barrerla con
+* .dc sin cambiar la del resto del circuito.
+* ---------------------------------------------------------------------------
+.subckt LM335 K A T
+* B1 fija la tension de ruptura; se le restan los 0,6 mV que cae R1 con 1 mA
+B1 n1 A V=10m*V(T)+2.73-0.6m
+R1 n2 n1 0.6
+D1 K n2 DLM335Z
+D2 A K DLM335F
+.model DLM335Z D(Ron=1m Roff=1G Vfwd=0 epsilon=1m)
+.model DLM335F D(Is=1e-14 N=1)
+.ends LM335
