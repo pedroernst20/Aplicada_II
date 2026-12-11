@@ -570,15 +570,15 @@
     "netclass_patterns": [
       {
         "netclass": "Potencia",
-        "pattern": "/Amplificador/+15V"
+        "pattern": "+15V"
       },
       {
         "netclass": "Potencia",
-        "pattern": "/Amplificador/-15V"
+        "pattern": "-15V"
       },
       {
         "netclass": "Potencia",
-        "pattern": "/Amplificador/GND"
+        "pattern": "GND"
       },
       {
         "netclass": "Potencia",

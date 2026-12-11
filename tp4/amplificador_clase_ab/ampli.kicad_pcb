@@ -288,7 +288,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -308,7 +308,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -460,7 +460,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(zone_connect 2)
 			(teardrops
 				(best_length_ratio 1)
@@ -481,7 +481,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(zone_connect 2)
 			(teardrops
 				(best_length_ratio 1)
@@ -694,7 +694,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -958,7 +958,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/RQ")
+			(net "Net-(R208-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(teardrops
@@ -1216,7 +1216,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/OP_OUT")
+			(net "Net-(R211-Pad2)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -1551,7 +1551,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/BL2")
+			(net "Net-(Q209-B)")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -2208,7 +2208,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/OP_OUT")
+			(net "Net-(R211-Pad2)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -2382,7 +2382,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(zone_connect 2)
 			(teardrops
 				(best_length_ratio 1)
@@ -2403,7 +2403,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(zone_connect 2)
 			(teardrops
 				(best_length_ratio 1)
@@ -2595,7 +2595,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_R")
+			(net "Net-(J201-PadR)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -2616,7 +2616,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_SUM")
+			(net "Net-(JP201-Pin_1)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -2829,7 +2829,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/RQ")
+			(net "Net-(R208-Pad2)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -3021,7 +3021,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/IN_OP")
+			(net "Net-(U201A-+)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -3042,7 +3042,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -3204,7 +3204,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/OP_OUT")
+			(net "Net-(R211-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(teardrops
@@ -3226,7 +3226,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/OP_OUT")
+			(net "Net-(R211-Pad2)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(teardrops
@@ -3799,7 +3799,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_R")
+			(net "Net-(J201-PadR)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -3820,7 +3820,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -3841,7 +3841,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_L")
+			(net "Net-(J201-PadT)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -3862,7 +3862,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_L")
+			(net "Net-(J201-PadT)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -4206,7 +4206,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.143678)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -4246,7 +4246,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(zone_connect 2)
 			(teardrops
 				(best_length_ratio 1)
@@ -5324,7 +5324,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/BL2")
+			(net "Net-(Q209-B)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -5592,7 +5592,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -6041,7 +6041,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/BL1")
+			(net "Net-(Q208-B)")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -6168,7 +6168,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(zone_connect 2)
@@ -6340,7 +6340,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -6511,7 +6511,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -6531,7 +6531,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -6638,7 +6638,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(zone_connect 2)
@@ -6790,7 +6790,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/SEL")
+			(net "Net-(JP201-Pin_2)")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -6810,7 +6810,7 @@
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/IN_OP")
+			(net "Net-(U201A-+)")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -8928,7 +8928,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.125)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -8949,7 +8949,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -9314,7 +9314,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.096154)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(teardrops
@@ -9651,7 +9651,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.143678)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -9671,7 +9671,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -10087,7 +10087,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.15625)
-			(net "/Amplificador/OP_OUT")
+			(net "Net-(R211-Pad2)")
 			(pintype "output")
 			(teardrops
 				(best_length_ratio 1)
@@ -10130,7 +10130,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/IN_OP")
+			(net "Net-(U201A-+)")
 			(pinfunction "+_3")
 			(pintype "input")
 			(teardrops
@@ -10152,7 +10152,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(pinfunction "V-_4")
 			(pintype "power_in")
 			(teardrops
@@ -10174,7 +10174,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "+_5")
 			(pintype "input")
 			(zone_connect 2)
@@ -10240,7 +10240,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(pinfunction "V+_8")
 			(pintype "power_in")
 			(teardrops
@@ -10555,7 +10555,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.143678)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -10575,7 +10575,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -10682,7 +10682,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(zone_connect 2)
@@ -11179,7 +11179,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(pinfunction "C_2")
 			(pintype "passive")
 			(teardrops
@@ -11470,7 +11470,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(teardrops
 				(best_length_ratio 1)
 				(max_length 2)
@@ -13801,7 +13801,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.125)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -13822,7 +13822,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -14960,7 +14960,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -15180,7 +15180,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -15372,7 +15372,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -15606,7 +15606,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/BL1")
+			(net "Net-(Q208-B)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -15714,7 +15714,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "6b6d8e5d-f143-4814-9fd6-db94d01cc9dd")
@@ -15885,7 +15885,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_L")
+			(net "Net-(J201-PadT)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -15906,7 +15906,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_SUM")
+			(net "Net-(JP201-Pin_1)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -16221,7 +16221,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(pinfunction "C_2")
 			(pintype "passive")
 			(teardrops
@@ -16691,7 +16691,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.113636)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(teardrops
@@ -16713,7 +16713,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(teardrops
@@ -16906,7 +16906,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 1)
@@ -17035,7 +17035,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/+15V")
+			(net "+15V")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "a0c80fa4-6537-415b-9c9e-4721e100c7e1")
@@ -17289,7 +17289,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.113636)
-			(net "/Amplificador/GND")
+			(net "GND")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(teardrops
@@ -17311,7 +17311,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/-15V")
+			(net "-15V")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(teardrops
@@ -17552,7 +17552,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/JACK_SUM")
+			(net "Net-(JP201-Pin_1)")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(teardrops
@@ -17574,7 +17574,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Amplificador/SEL")
+			(net "Net-(JP201-Pin_2)")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(teardrops
@@ -17883,7 +17883,7 @@
 		(end 147.5 74.4)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "17b0b580-7eda-4e3b-9dab-0382bc832d99")
 	)
 	(segment
@@ -17891,7 +17891,7 @@
 		(end 150.381 104)
 		(width 1.5)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "5b86a4e6-2131-4101-92b9-93285446973d")
 	)
 	(segment
@@ -17899,7 +17899,7 @@
 		(end 140.8 100.539999)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "6c127395-c4ae-4398-b64b-075daf33f3fd")
 	)
 	(segment
@@ -17907,7 +17907,7 @@
 		(end 148 107)
 		(width 1.5)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "6dc8c89f-c76f-49a6-8307-bdb4e0c7d69a")
 	)
 	(segment
@@ -17915,7 +17915,7 @@
 		(end 149.4 74.4)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "6e63d6fa-2f56-4325-9fa0-2b31babfb994")
 	)
 	(segment
@@ -17923,7 +17923,7 @@
 		(end 142.5 73.5)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "7a0a93f4-321b-433b-9e30-3d4238feca71")
 	)
 	(segment
@@ -17931,7 +17931,7 @@
 		(end 174 57)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "83dcf2af-4ece-4d9d-b776-d052279636f3")
 	)
 	(segment
@@ -17939,7 +17939,7 @@
 		(end 148 106.381)
 		(width 1.5)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "8aa67cc6-712e-4322-a404-9deb0d63dd83")
 	)
 	(segment
@@ -17947,7 +17947,7 @@
 		(end 144 54.6)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "8e245cd6-0dd3-402d-a27f-5055dbeef4db")
 	)
 	(segment
@@ -17955,7 +17955,7 @@
 		(end 174 59)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "94dcf431-1f7c-4ab0-ba29-977d9e21af1d")
 	)
 	(segment
@@ -17963,7 +17963,7 @@
 		(end 148 111)
 		(width 1.5)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "b0169633-b748-433e-8c1c-95d6b12dc21a")
 	)
 	(segment
@@ -17971,7 +17971,7 @@
 		(end 150.38 75.38)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "cbcb609e-939f-4214-8120-a282ba899e09")
 	)
 	(segment
@@ -17979,7 +17979,7 @@
 		(end 148 107)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "ce594610-7188-4785-9c6f-879eaf868b52")
 	)
 	(segment
@@ -17987,7 +17987,7 @@
 		(end 148 113.5)
 		(width 1.5)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "d0291b25-feb5-434f-ba03-b07fc58cb3e9")
 	)
 	(segment
@@ -17995,7 +17995,7 @@
 		(end 171.6 54.6)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "dbb6e65a-9567-45ad-ae16-0618746dc0cb")
 	)
 	(segment
@@ -18003,7 +18003,7 @@
 		(end 142.5 98.84)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "ec92d1d9-385e-4211-a76e-6cd2b8d5aa4b")
 	)
 	(segment
@@ -18011,7 +18011,7 @@
 		(end 142.5 56.1)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "f0040d9d-e178-4ea7-ac68-6fcb37d03423")
 	)
 	(segment
@@ -18019,7 +18019,7 @@
 		(end 143.4 74.4)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(uuid "f31ea84a-3805-41dc-a305-39708913efef")
 	)
 	(segment
@@ -18059,7 +18059,7 @@
 		(end 183 75.75)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/RQ")
+		(net "Net-(R208-Pad2)")
 		(uuid "69d839a5-27df-48eb-b0c4-1ea354d2e6f0")
 	)
 	(segment
@@ -18067,7 +18067,7 @@
 		(end 178.9 73.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/RQ")
+		(net "Net-(R208-Pad2)")
 		(uuid "7aeb92b4-df67-4357-9311-ac873aca34fa")
 	)
 	(segment
@@ -18075,7 +18075,7 @@
 		(end 180.75 73.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/RQ")
+		(net "Net-(R208-Pad2)")
 		(uuid "8da6db42-3d24-41a8-a4ba-cdccc8912705")
 	)
 	(segment
@@ -18275,7 +18275,7 @@
 		(end 161.5 86.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(uuid "4b429682-73fa-44d1-a3ec-b83427dbce42")
 	)
 	(segment
@@ -18283,7 +18283,7 @@
 		(end 161.5 79.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(uuid "71edb866-4a6d-4111-b0eb-4e235d7f3006")
 	)
 	(segment
@@ -18291,7 +18291,7 @@
 		(end 166.579999 86.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(uuid "892845ac-9b76-48ee-9cf2-2083212e4491")
 	)
 	(segment
@@ -18347,7 +18347,7 @@
 		(end 166.38 66.539999)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/BL2")
+		(net "Net-(Q209-B)")
 		(uuid "2ad78e0d-0631-41be-9bf3-d3aa1e6343cc")
 	)
 	(segment
@@ -18355,7 +18355,7 @@
 		(end 168.92 64)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/BL2")
+		(net "Net-(Q209-B)")
 		(uuid "d04fe028-3a5f-44e0-b498-763a494724c9")
 	)
 	(segment
@@ -18363,7 +18363,7 @@
 		(end 166.38 68)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/BL2")
+		(net "Net-(Q209-B)")
 		(uuid "ebd24613-3e47-4d90-80a0-390cc3556df1")
 	)
 	(segment
@@ -18587,7 +18587,7 @@
 		(end 114.3 57.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_R")
+		(net "Net-(J201-PadR)")
 		(uuid "1528c2e8-eb10-4d35-8667-d4b594600752")
 	)
 	(segment
@@ -18595,7 +18595,7 @@
 		(end 124.46 72)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_SUM")
+		(net "Net-(JP201-Pin_1)")
 		(uuid "2d22539d-46fb-4524-a3ce-d4fcaf97d70e")
 	)
 	(segment
@@ -18603,7 +18603,7 @@
 		(end 124.46 66.96)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_SUM")
+		(net "Net-(JP201-Pin_1)")
 		(uuid "837d786e-8ae3-4187-9aba-a1343b08027c")
 	)
 	(segment
@@ -18611,7 +18611,7 @@
 		(end 125.5 68)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_SUM")
+		(net "Net-(JP201-Pin_1)")
 		(uuid "dd619cbb-63a1-473e-9548-8d4da78a652e")
 	)
 	(segment
@@ -18635,7 +18635,7 @@
 		(end 152.92 79.5)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(uuid "c8b2d6a9-eda6-4767-81f1-f15d278418d9")
 	)
 	(segment
@@ -18643,7 +18643,7 @@
 		(end 152 82.2)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(uuid "d02f42eb-af05-4b5e-bf31-f82fa114754a")
 	)
 	(segment
@@ -18651,7 +18651,7 @@
 		(end 152.92 81.28)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(uuid "da2d5f39-147b-4deb-8373-7b1be410063f")
 	)
 	(segment
@@ -18659,7 +18659,7 @@
 		(end 146.95 87.55)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(uuid "e680b4f1-fddd-45c4-b836-9445b58298b6")
 	)
 	(segment
@@ -18699,7 +18699,7 @@
 		(end 106.8 66.9)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(uuid "3dd72776-4faf-48c3-a258-fe917994fc02")
 	)
 	(segment
@@ -18707,7 +18707,7 @@
 		(end 109.75 72)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(uuid "ae10a983-7515-4479-b4cb-971d0e6b6aec")
 	)
 	(segment
@@ -18715,7 +18715,7 @@
 		(end 106.8 66.9)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(uuid "defcf3dc-469c-4c4c-a1d2-a6baf2855d06")
 	)
 	(segment
@@ -18723,7 +18723,7 @@
 		(end 106.8 69.05)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(uuid "f1f08f1d-12c6-46a4-b4e3-59af2cbc50af")
 	)
 	(segment
@@ -18955,7 +18955,7 @@
 		(end 184.84 95.1)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/BL1")
+		(net "Net-(Q208-B)")
 		(uuid "216c627d-8bd3-4ab9-9bf6-d5773df882be")
 	)
 	(segment
@@ -18963,7 +18963,7 @@
 		(end 177.76 95.1)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/BL1")
+		(net "Net-(Q208-B)")
 		(uuid "e35f247b-6e0f-4c21-b424-d082a50eac9b")
 	)
 	(segment
@@ -18971,7 +18971,7 @@
 		(end 177.06 94.4)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/BL1")
+		(net "Net-(Q208-B)")
 		(uuid "f194d955-71f4-4a5d-ac90-5d07642caf3b")
 	)
 	(segment
@@ -18987,7 +18987,7 @@
 		(end 158 99.5)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "04f88ddc-970e-4d22-b158-dd38b32f0bc6")
 	)
 	(segment
@@ -18995,7 +18995,7 @@
 		(end 192 59)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "0cb357a0-435d-4cfb-80bf-5bde31693984")
 	)
 	(segment
@@ -19003,7 +19003,7 @@
 		(end 175.555 103.8)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "1806ffa7-3d97-4bc0-820c-aae11a283dbd")
 	)
 	(segment
@@ -19011,7 +19011,7 @@
 		(end 158 87.12)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "2bb15818-2d6f-41fc-9271-30205ed81891")
 	)
 	(segment
@@ -19019,7 +19019,7 @@
 		(end 173.95 102.195)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "5271b26a-c83d-438a-b19e-40240b673f4c")
 	)
 	(segment
@@ -19027,7 +19027,7 @@
 		(end 190.5 101.2)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "56ced45e-569f-429e-a934-ab8140066e6d")
 	)
 	(segment
@@ -19035,7 +19035,7 @@
 		(end 158.59 100.09)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "a1251272-92d0-4a8c-a999-c6a085eeb5fb")
 	)
 	(segment
@@ -19043,7 +19043,7 @@
 		(end 159.7 101.2)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "b5fd0dee-6569-410b-8798-8a65e5789812")
 	)
 	(segment
@@ -19051,7 +19051,7 @@
 		(end 173.95 101.2)
 		(width 1.2)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "b6aff259-1658-450c-a794-8eebfb16751f")
 	)
 	(segment
@@ -19059,7 +19059,7 @@
 		(end 192 111)
 		(width 1.5)
 		(layer "B.Cu")
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(uuid "cbb76f1b-8245-4084-9c74-cf632ad127dd")
 	)
 	(segment
@@ -19067,7 +19067,7 @@
 		(end 131.949999 82.2)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/SEL")
+		(net "Net-(JP201-Pin_2)")
 		(uuid "0a3e49ee-a0cf-4a45-b854-435b508099f9")
 	)
 	(segment
@@ -19075,7 +19075,7 @@
 		(end 131.949999 71.45)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/SEL")
+		(net "Net-(JP201-Pin_2)")
 		(uuid "8de42d6d-0a6a-43b8-99d4-5700401eca2f")
 	)
 	(segment
@@ -19083,7 +19083,7 @@
 		(end 131.039999 70.539999)
 		(width 1)
 		(layer "B.Cu")
-		(net "/Amplificador/SEL")
+		(net "Net-(JP201-Pin_2)")
 		(uuid "8eb8af9f-56aa-40d3-95da-26e54ff99ae5")
 	)
 	(segment
@@ -19345,7 +19345,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30017)
@@ -19392,7 +19392,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30025)
@@ -19523,7 +19523,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30043)
@@ -19560,7 +19560,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30088)
@@ -19601,7 +19601,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30024)
@@ -19768,7 +19768,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_SUM")
+		(net "Net-(JP201-Pin_1)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30070)
@@ -19852,7 +19852,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/BL2")
+		(net "Net-(Q209-B)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30117)
@@ -19891,7 +19891,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30037)
@@ -19935,7 +19935,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30040)
@@ -20021,7 +20021,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30097)
@@ -20299,7 +20299,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_SUM")
+		(net "Net-(JP201-Pin_1)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30106)
@@ -20422,7 +20422,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30021)
@@ -20461,7 +20461,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30091)
@@ -20579,7 +20579,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30073)
@@ -20666,7 +20666,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_R")
+		(net "Net-(J201-PadR)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30089)
@@ -20751,7 +20751,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30094)
@@ -20833,7 +20833,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/BL1")
+		(net "Net-(Q208-B)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30077)
@@ -20875,7 +20875,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30053)
@@ -20953,7 +20953,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30031)
@@ -21059,7 +21059,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30062)
@@ -21228,7 +21228,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30092)
@@ -21307,7 +21307,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/BL2")
+		(net "Net-(Q209-B)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30110)
@@ -21516,7 +21516,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30083)
@@ -21643,7 +21643,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/RQ")
+		(net "Net-(R208-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30065)
@@ -21728,7 +21728,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30095)
@@ -21838,7 +21838,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30010)
@@ -21963,7 +21963,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/SEL")
+		(net "Net-(JP201-Pin_2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30057)
@@ -22009,7 +22009,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30018)
@@ -22054,7 +22054,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30042)
@@ -22131,7 +22131,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30072)
@@ -22173,7 +22173,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30038)
@@ -22217,7 +22217,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30069)
@@ -22304,7 +22304,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_L")
+		(net "Net-(J201-PadT)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30046)
@@ -22519,7 +22519,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30028)
@@ -22777,7 +22777,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/BL1")
+		(net "Net-(Q208-B)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30109)
@@ -22863,7 +22863,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30029)
@@ -22987,7 +22987,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30030)
@@ -23072,7 +23072,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/IN_OP")
+		(net "Net-(U201A-+)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30066)
@@ -23198,7 +23198,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30033)
@@ -23364,7 +23364,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30116)
@@ -23611,7 +23611,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/GND")
+		(net "GND")
 		(layer "B.Cu")
 		(uuid "d698d438-297f-4c0d-8087-b8b89f8fef4d")
 		(hatch edge 0.5)
@@ -25529,7 +25529,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30034)
@@ -25697,7 +25697,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/OP_OUT")
+		(net "Net-(R211-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30019)
@@ -25744,7 +25744,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_SUM")
+		(net "Net-(JP201-Pin_1)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30085)
@@ -25944,7 +25944,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/SEL")
+		(net "Net-(JP201-Pin_2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30023)
@@ -25989,7 +25989,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30051)
@@ -26100,7 +26100,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30035)
@@ -26189,7 +26189,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/RQ")
+		(net "Net-(R208-Pad2)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30115)
@@ -26232,7 +26232,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/-15V")
+		(net "-15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30036)
@@ -26351,7 +26351,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/JACK_R")
+		(net "Net-(J201-PadR)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30060)
@@ -26396,7 +26396,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30050)
@@ -26474,7 +26474,7 @@
 		)
 	)
 	(zone
-		(net "/Amplificador/+15V")
+		(net "+15V")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30032)

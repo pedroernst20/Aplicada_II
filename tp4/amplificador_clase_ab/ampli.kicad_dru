@@ -13,15 +13,15 @@
 
 # Zonas de mordida de los cocodrilos: ahi solo puede pasar la red del pad.
 (rule "Mordida TP201"
-  (condition "A.intersectsArea('MORDIDA_TP201') && A.NetName != '/Amplificador/+15V'")
+  (condition "A.intersectsArea('MORDIDA_TP201') && A.NetName != '+15V'")
   (constraint disallow track via))
 
 (rule "Mordida TP202"
-  (condition "A.intersectsArea('MORDIDA_TP202') && A.NetName != '/Amplificador/GND'")
+  (condition "A.intersectsArea('MORDIDA_TP202') && A.NetName != 'GND'")
   (constraint disallow track via))
 
 (rule "Mordida TP203"
-  (condition "A.intersectsArea('MORDIDA_TP203') && A.NetName != '/Amplificador/-15V'")
+  (condition "A.intersectsArea('MORDIDA_TP203') && A.NetName != '-15V'")
   (constraint disallow track via))
 
 (rule "Mordida TP204"
@@ -29,7 +29,7 @@
   (constraint disallow track via))
 
 (rule "Mordida TP205"
-  (condition "A.intersectsArea('MORDIDA_TP205') && A.NetName != '/Amplificador/GND'")
+  (condition "A.intersectsArea('MORDIDA_TP205') && A.NetName != 'GND'")
   (constraint disallow track via))
 
 (rule "Mordida TP206"
@@ -37,6 +37,6 @@
   (constraint disallow track via))
 
 (rule "Mordida TP207"
-  (condition "A.intersectsArea('MORDIDA_TP207') && A.NetName != '/Amplificador/GND'")
+  (condition "A.intersectsArea('MORDIDA_TP207') && A.NetName != 'GND'")
   (constraint disallow track via))
 
