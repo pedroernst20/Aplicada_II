@@ -275,5 +275,16 @@
 		(thermal_bridge_angle 45)
 		(uuid "bb06eec6-72cf-4ca0-9ad4-216de1f1c79f")
 	)
+	(model "${KIPRJMOD}/ecualizador.3dshapes/Pote_16mm_Lengueta_90grados.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(embedded_fonts no)
 )

@@ -283,5 +283,16 @@
 		(remove_unused_layers no)
 		(uuid "d85d487d-488e-4974-b2cb-db14adb0dc78")
 	)
+	(model "${KIPRJMOD}/ecualizador.3dshapes/Jack_3.5mm_PJ307_5pin_Horizontal.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(embedded_fonts no)
 )

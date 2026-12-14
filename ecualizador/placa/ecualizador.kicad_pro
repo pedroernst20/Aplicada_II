@@ -269,7 +269,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "2.0"
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -805,11 +805,11 @@
       "Audio"
     ],
     [
-      "acf8f161-7c96-4d2c-8ee9-2c531dbac8f6",
+      "84eb9d81-971d-47dc-b8ae-d9b55222ed25",
       "Detectores"
     ],
     [
-      "b00649b8-9051-460b-9ed6-443e36d60cbe",
+      "fa66f9b0-a271-4a08-9f68-6a2354a801c9",
       "Blue Pill"
     ]
   ],
