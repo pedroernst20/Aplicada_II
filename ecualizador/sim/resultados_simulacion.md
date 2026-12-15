@@ -33,7 +33,7 @@
 | Salida al TP4 | 100 Ω en serie | — | Aísla el operacional de la capacidad del cable |
 | Detector de banda (×3) | Detector de pico de precisión con ganancia | 1N4148, 470 nF, 33k + 68k | Ganancia 1 + 33k/68k = 1,49; descarga 101k · 470 nF = 47 ms |
 | Protección del ADC (×3) | 10k en serie, Schottky a 3,3 V, 10 nF a masa | 1N5711 (el BAT46 y el BAT41 no se consiguieron) | El detector nunca da tensión negativa, así que alcanza un solo diodo |
-| Detector de recorte | Detector de pico de VEQ + comparador con histéresis | 1N4148, 220 nF // 1M; umbral 82k / 6k2 desde +15 V, 1M de realimentación | Umbral: 5,66 V pico en el parlante (2 W en 8 Ω) / 4,97 (ganancia del TP4) = 1,14 V pico |
+| Detector de recorte | Detector de pico de VEQ + comparador con histéresis | 1N4148, 220 nF // 1M; umbral 68k / 5k1 desde +15 V (diseño: 82k / 6k2), 1M de realimentación | Umbral de diseño: 5,66 V pico en el parlante (2 W en 8 Ω) / 4,97 (ganancia del TP4) = 1,14 V pico. Con los valores de la placa: 1,10 V pico (1,9 W) |
 | Salida del recorte | Comparador → 1N4148 → 22k → BC547B (47k base-emisor), 10k a 3,3 V; LED rojo con 1k5 y 1N4148 hacia la salida del comparador | — | Sin recorte el BC547 conduce y EXTI queda en 0 V. Con recorte la salida del comparador baja a −13 V: EXTI sube a 3,3 V y el LED prende |
 
 ### Reparto de operacionales (provisorio)
@@ -109,18 +109,20 @@ Tono de 100 Hz, 1 kHz y 8 kHz (250 ms cada uno) y silencio. Tensión media al AD
 
 ### Detector de recorte (`eq_tran_recorte.cir`, `eq_tran_histeresis.cir`)
 
+Con R34 = 68k y R35 = 5k1, los valores que se pusieron en la placa (el diseño usaba 82k y 6k2).
+
 ![Detector de recorte](figuras/recorte.png)
 
 | Ensayo | Resultado |
 |---|---|
-| Dispara con VEQ de | **1,14 V pico** → 5,67 V en el parlante = **2,01 W** |
-| Suelta con VEQ de | 0,97 V pico (1,46 W) |
-| Umbral sin recorte / con recorte | 1,126 V / 0,971 V |
-| Retardo desde que VEQ pasa el umbral hasta que EXTI sube | **4,7 µs** (el anteproyecto pide menos de 20 µs) |
+| Dispara con VEQ de | **1,10 V pico** → 5,49 V en el parlante = **1,89 W** |
+| Suelta con VEQ de | 0,98 V pico (1,48 W) |
+| Umbral sin recorte / con recorte | 1,105 V / 0,978 V |
+| Retardo desde que VEQ pasa el umbral hasta que EXTI sube | **6,9 µs** (el anteproyecto pide menos de 20 µs) |
 | EXTI sin recorte / con recorte | 0,009 V / 3,30 V |
 | Corriente del LED | 7,3 mA |
 | Después de 100 ms de recorte, el LED sigue prendido | 51 ms |
-| Ráfaga de 5 ms: el LED queda prendido | **66 ms** (se ve) |
+| Ráfaga de 5 ms: el LED queda prendido | **67 ms** (se ve) |
 
 ## Niveles de la cadena completa
 
@@ -131,7 +133,7 @@ Tono de 100 Hz, 1 kHz y 8 kHz (250 ms cada uno) y silencio. Tensión media al AD
 
 - El detector de recorte mira VEQ, no la salida real del TP4: avisa cuando la salida pasa de 2 W, no cuando el amplificador recorta de verdad (≈ 6,8 W). Así no hace falta traer la salida del TP4 con otro cable (decisión del 2026-11-08).
 - Solo detecta los picos positivos. Para audio alcanza, porque la señal es simétrica.
-- El umbral depende de los +15 V (divisor 82k / 6k2): un 1 % de error en la fuente corre el umbral un 1 %.
+- El umbral depende de los +15 V (divisor 68k / 5k1): un 1 % de error en la fuente corre el umbral un 1 %.
 
 ## Paridad con el esquemático de KiCad
 

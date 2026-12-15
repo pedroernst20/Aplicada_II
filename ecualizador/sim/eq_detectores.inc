@@ -34,14 +34,15 @@ CADT ADC_T 0 10n
 
 * ---------------- Detector de recorte (U4 = TL082) ----------------
 * U4A: detector de pico de VEQ (220n // 1M = 220 ms: el LED queda prendido unas decenas de ms). U4B: comparador con histeresis.
-* Umbral: 5,66 V pico en el parlante (2 W en 8 ohm) / 4,97 (ganancia del TP4) = 1,14 V pico en VEQ.
+* Umbral: 68k/5k1 desde +15 V con 1 M de histeresis: dispara con 1,10 V pico en VEQ (5,47 V en el parlante, 1,9 W en 8 ohm)
+* y suelta con 0,98 V. El diseno usaba 82k/6k2 (1,14 V = 5,66 V / 4,97); en la placa se pusieron 68k y 5k1.
 XU4A VEQ CC VCC VEE OC TL08X_SINGLE
 DPC OC CC 1N4148
 CPC CC 0 220n
 RPC CC 0 1Meg
 XU4B REF CC VCC VEE OK TL08X_SINGLE
-RR1 VCC REF 82k
-RR2 REF 0 6.2k
+RR1 VCC REF 68k
+RR2 REF 0 5.1k
 RRH OK REF 1Meg
 * Sin recorte OK esta alto: Q1 conduce y EXTI queda en 0. Con recorte OK baja: EXTI sube a 3,3 V y se prende el LED.
 DQ OK NQ 1N4148

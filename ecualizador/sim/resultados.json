@@ -118,20 +118,20 @@
     }
   },
   "recorte": {
-    "ref_sin_recorte_V": 1.126,
-    "ref_con_recorte_V": 0.971,
-    "retardo_exti_us": 5.4,
+    "ref_sin_recorte_V": 1.105,
+    "ref_con_recorte_V": 0.978,
+    "retardo_exti_us": 6.9,
     "exti_bajo_V": 0.009,
     "exti_alto_V": 3.3,
     "led_mA": 7.3,
-    "sostiene_despues_del_recorte_ms": 53.5,
-    "rafaga_5ms_dura_ms": 67.4
+    "sostiene_despues_del_recorte_ms": 51.0,
+    "rafaga_5ms_dura_ms": 66.7
   },
   "histeresis": {
-    "dispara_VEQ_pico_V": 1.128,
-    "suelta_VEQ_pico_V": 0.972,
-    "dispara_parlante_V": 5.6,
-    "dispara_potencia_W": 1.96,
-    "suelta_potencia_W": 1.46
+    "dispara_VEQ_pico_V": 1.105,
+    "suelta_VEQ_pico_V": 0.979,
+    "dispara_parlante_V": 5.49,
+    "dispara_potencia_W": 1.89,
+    "suelta_potencia_W": 1.48
   }
 }
